@@ -5,6 +5,9 @@
 # Optional figure: image = path under /assets/img/ (shown only once that file exists), caption = one line under it; image_width = display width in px (default 520).
 # Optional preview card: link = {url, site, title, description, mark or image}.
 # Optional video card: video = {url, site, title, description, mark, thumbnail}; shows "Video · <site>"; mark labels the thumbnail if the image can't load.
+- date: Nov 2026   # CSE DSI Fall 2026 seed grant; award letter dated Nov 23, 2026 (Sean, 2026-11-26)
+  type: Funding
+  text: 'Our group received a seed grant from the <a href="https://cse.umn.edu/dsi">UMN CSE Data Science Initiative</a> (AI for Science and Science of AI; lead: Shancong (Sean) Mou) for “<a href="/projects/#gbm-twin">Differentiable Digital Twins of Glioblastoma–Immune Dynamics: Derivative-Informed Neural Agent-Based Models for Personalized Chemoradiation</a>,” with Kevin Leder (ISyE), Jasmine Foo (Mathematics) and Lindsey Sloan (Radiation Oncology). It funds a graduate research assistant for one year (2027).'
 - date: Nov 2026   # IISE QCRE webinar, Wed Nov 11, 7:00-8:00 PM CT; title and time from the IISE event page (Sean, 2026-11-10)
   type: Talk
   text: 'Invited webinar “Physics-Informed Learning Meets Large-Scale Optimization” in the <a href="https://www.iise.org/details.aspx?id=898">IISE Quality Control &amp; Reliability Engineering (QCRE) Division</a> webinar series, Wednesday, Nov 11, 2026, 7:00–8:00 PM CT, online (<a href="https://link.iise.org/Physics-Informed">event page</a>).'
