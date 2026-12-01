@@ -5,6 +5,9 @@
 # Optional figure: image = path under /assets/img/ (shown only once that file exists), caption = one line under it; image_width = display width in px (default 520).
 # Optional preview card: link = {url, site, title, description, mark or image}.
 # Optional video card: video = {url, site, title, description, mark, thumbnail}; shows "Video · <site>"; mark labels the thumbnail if the image can't load.
+- date: Dec 2026   # NVIDIA GTC DC poster PDC61287; reception time from GTCDC_Content email of Nov 19 (Sean, 2026-12-01)
+  type: Talk
+  text: '“Derivative-Informed Training of Neural Operators On-the-Fly via Sketched Tangent Consistency” at <a href="https://www.nvidia.com/en-us/gtc/dc/">NVIDIA GTC Washington, D.C. 2026</a>, Wednesday, Dec 2, 5:00–7:00 PM ET, Expo Hall, Ronald Reagan Building (<a href="https://arxiv.org/abs/2609.32797">paper</a>).'
 - date: Nov 2026   # CSE DSI Fall 2026 seed grant; award letter dated Nov 23, 2026 (Sean, 2026-11-26)
   type: Funding
   text: 'Our group received a seed grant from the <a href="https://cse.umn.edu/dsi">UMN CSE Data Science Initiative</a> (AI for Science and Science of AI; lead: Shancong (Sean) Mou) for “<a href="/projects/#gbm-twin">Differentiable Digital Twins of Glioblastoma–Immune Dynamics: Derivative-Informed Neural Agent-Based Models for Personalized Chemoradiation</a>,” with Kevin Leder (ISyE), Jasmine Foo (Mathematics) and Lindsey Sloan (Radiation Oncology). It funds a graduate research assistant for one year (2027).'
