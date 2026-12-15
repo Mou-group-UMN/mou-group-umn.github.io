@@ -11,6 +11,11 @@ description: The Mou Group, led by Shancong (Sean) Mou at the University of Minn
 
 <section class="h-intro">
 <p class="statement">{{ h.statement }}</p>
+{% if h.papers %}<div class="h-papers">
+<div class="eyebrow">{{ h.papers.title }}</div>
+{% for g in h.papers.groups %}<div class="hp-g">{{ g.name }}</div>
+<ul class="hp-list">{% for p in g.items %}<li>{% if p.url %}<a href="{{ p.url }}">{{ p.text }}</a>{% else %}{{ p.text }}{% endif %}{% if p.venue %} <span class="hp-v">({{ p.venue }})</span>{% endif %}{% if p.award %}<span class="award">{{ p.award }}</span>{% endif %}</li>{% endfor %}</ul>
+{% endfor %}</div>{% endif %}
 {% if h.practitioners %}<p class="pr-note">{{ h.practitioners }}</p>{% endif %}
 </section>
 

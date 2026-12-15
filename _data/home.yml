@@ -5,6 +5,20 @@ statement: >-
   learning (modeling), large-scale optimization (algorithms) and computational science (efficient
   implementation), with applications in vision-based industrial inspection, advanced manufacturing, energy
   systems and more.
+papers:   # "Related papers" block right under the statement (Sean, 2026-12-15); each item: text, url (optional), venue, award (optional, gold badge as on Publications)
+  title: Related papers
+  groups:
+    - name: Physics-informed learning × large-scale optimization
+      items:
+        - {text: "Derivative-informed training of neural operators without derivative labels", url: "https://arxiv.org/abs/2609.32797", venue: "NeurIPS 2026"}
+        - {text: "Online automatic preconditioning for physics-informed training of neural operators", venue: "arXiv, coming soon"}   # add url (and venue "arXiv 2026") once it is on arXiv
+    - name: Bilevel optimization
+      items:
+        - {text: "Natural hypergradient descent for bilevel optimization", url: "https://proceedings.mlr.press/v306/kong26a.html", venue: "ICML 2026", award: "INFORMS QSR Best Student Paper Finalist"}
+    - name: Applications
+      items:
+        - {text: "Controllable, downstream-task-aware synthetic data generation via bilevel optimization", url: "https://ieeexplore.ieee.org/document/11053803/", venue: "IEEE T-ASE 2025"}
+        - {text: "Robust GAN inversion for unsupervised pixel-wise anomaly detection", url: "https://arxiv.org/abs/2302.12464", venue: "ICLR 2023", award: "IISE QCRE Best Track Paper"}
 practitioners: >-   # note under the statement (Sean, 2026-10-01); HTML allowed
   <strong>For practitioners:</strong> our work is industrial and physical AI, that is, AI that understands
   and improves real machines, plants and energy systems. It rests on three parts that need one another.
