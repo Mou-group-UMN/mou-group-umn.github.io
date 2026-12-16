@@ -11,7 +11,7 @@ papers:   # "Related papers" block right under the statement (Sean, 2026-12-15);
     - name: Physics-informed learning × large-scale optimization
       items:
         - {text: "Derivative-informed training of neural operators without derivative labels", url: "https://arxiv.org/abs/2609.32797", venue: "NeurIPS 2026"}
-        - {text: "Online automatic preconditioning for physics-informed training of neural operators", venue: "arXiv, coming soon"}   # add url (and venue "arXiv 2026") once it is on arXiv
+        - {text: "Online automatic preconditioning for physics-informed training of neural operators", url: "https://arxiv.org/abs/2612.23320", venue: "arXiv 2026"}
     - name: Bilevel optimization
       items:
         - {text: "Natural hypergradient descent for bilevel optimization", url: "https://proceedings.mlr.press/v306/kong26a.html", venue: "ICML 2026", award: "INFORMS QSR Best Student Paper Finalist"}
