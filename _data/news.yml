@@ -5,6 +5,9 @@
 # Optional figure: image = path under /assets/img/ (shown only once that file exists), caption = one line under it; image_width = display width in px (default 520).
 # Optional preview card: link = {url, site, title, description, mark or image}.
 # Optional video card: video = {url, site, title, description, mark, thumbnail}; shows "Video · <site>"; mark labels the thumbnail if the image can't load.
+- date: Dec 2026   # CVPR 2027 decision email of Dec 23, 2026: submission #197 accepted as a full-day workshop (Sean, 2026-12-29)
+  type: Workshop
+  text: 'VISION’27: From Supervision to Agentic Systems, the 5th Workshop on Vision-based Industrial Inspection, was accepted as a full-day workshop at CVPR 2027 in Seattle (<a href="/workshops/">keynote speakers and updates</a>).'
 - date: Dec 2026   # NVIDIA GTC DC poster PDC61287; reception time from GTCDC_Content email of Nov 19 (Sean, 2026-12-01)
   type: Talk
   text: '“Derivative-Informed Training of Neural Operators On-the-Fly via Sketched Tangent Consistency” at <a href="https://www.nvidia.com/en-us/gtc/dc/">NVIDIA GTC Washington, D.C. 2026</a>, Wednesday, Dec 2, 5:00–7:00 PM ET, Expo Hall, Ronald Reagan Building (<a href="https://arxiv.org/abs/2609.32797">paper</a>).'
